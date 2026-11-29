@@ -46,5 +46,7 @@ Friedrich-M/UniMate — 사람·네발짐승·새·용처럼 뼈대가 달라도
 
 alchaincyf/3d-vibe-coding-handbook — 이미지로 3D 모델을 만든 뒤 폴리곤 줄이기·리깅·애니메이션까지 직접 해보고 쓴 386쪽 핸드북(중국어). 문제 증상별로 찾아보는 색인이 알짜예요
 
-혼자 게임 만드는 분들은 에셋이랑 모션만 AI한테 맡겨도 체감이 확 달라요.
-써보고 괜찮았던 도구 있으면 댓글로 알려주세요 🙌
+
+게임개발 스킬+ 
+https://github.com/gamedev-skills/awesome-gamedev-agent-skills
+
