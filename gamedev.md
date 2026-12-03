@@ -117,3 +117,7 @@ alchaincyf/3d-vibe-coding-handbook — 이미지로 3D 모델을 만든 뒤 폴�
 Motion2MixamoRig로 ATEEZ BAD 영상 만들기
 혼자 게임 만드는 분들은 에셋이랑 모션만 AI한테 맡겨도 체감이 확 달라요.
 써보고 괜찮았던 도구 있으면 댓글로 알려주세요 
+
+
+- https://github.com/donchitos/claude-code-game-studios
+- 
