@@ -120,4 +120,4 @@ Motion2MixamoRig로 ATEEZ BAD 영상 만들기
 
 
 - https://github.com/donchitos/claude-code-game-studios
-- 
+- 게임개발 지식베이스 위치:   obsidian-org-knowledge/org/byeongsuko/wiki/game
