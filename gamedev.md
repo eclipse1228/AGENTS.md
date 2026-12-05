@@ -121,3 +121,10 @@ Motion2MixamoRig로 ATEEZ BAD 영상 만들기
 
 - https://github.com/donchitos/claude-code-game-studios
 - 게임개발 지식베이스 위치:   obsidian-org-knowledge/org/byeongsuko/wiki/game
+
+---
+# game vfx
+1. https://github.com/MRRengi/rng-vfx :애니풍 베기, 마법, 연기 등의 형태·타이밍·밝기를 설계하고 검수합니다. Unity VFX Graph, Unreal Niagara, three.js 레퍼런스가 있습니다.
+2. https://github.com/sekaikx/ForgeSkills: 피격 순간에 히트스톱, 화면 흔들림, 파티클, 파편을 조합해 타격감을 만드는 데 참고합니다.
+3. https://github.com/kanaworksai-hue/effekseer-vfx-skill :Effekseer 효과를 절차적으로 만들거나 영상 프레임을 플립북으로 가공합니다. Godot과 Unity URP 재생 예제가 있습니다.
+4. https://github.com/scenario-labs/skills : DCC 및 엔진 제어. Blender, Maya, ZBrush, Unreal, Unity 등 로컬에 설치된 툴과 에셋 생성 파이프라인을 에이전트 스킬로 묶어 텍스처·메시·이펙트 리소스 제작 전반을 자동화할 때 유용합니다.
