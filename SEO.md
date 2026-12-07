@@ -648,3 +648,115 @@ bot.topia
 | **`GoogleChrome/lighthouse-ci`**       | 반복 측정, assertions, CI 연동                | **스킬이 아니라 자동 검증 도구입니다.** 이후 코드를 바꿨을 때 성능이나 기술적 품질이 다시 나빠지는 것을 감지하는 데 사용합니다. ([GitHub](https://github.com/GoogleChrome/lighthouse-ci "https://github.com/GoogleChrome/lighthouse-ci"))                                                                                                      |
 | **`AgriciDaniel/claude-seo`**          | 페이지·기술 SEO 진단, 사이트 계획                   | 배포된 사이트를 더 광범위하게 진단할 때 선택할 수 있습니다. 현재는 앞의 구현·정보구조 스킬부터 시작하고 필요할 때 추가하는 구성을 권합니다. ([GitHub](https://github.com/AgriciDaniel/claude-seo "https://github.com/AgriciDaniel/claude-seo"))                                                                                                       |
 
+
+---
+# SEO keywords
+📂 SEO
+┃
+┣ 📂 Keyword Research
+┃ ┣ 📂 Discovery
+┃ ┣ 📂 Difficulty
+┃ ┣ 📂 Search Volume
+┃ ┣ 📂 Search Intent
+┃ ┣ 📂 Low-competition
+┃ ┣ 📂 Gap Analysis
+┃ ┗ 📂 Clustering
+┃
+┣ 📂 On-page SEO
+┃ ┣ 📂 Title
+┃ ┣ 📂 Meta Descriptions
+┃ ┣ 📂 Heading Optimization
+┃ ┣ 📂 URL Optimization
+┃ ┣ 📂 Internal Linking
+┃ ┣ 📂 Image SEO
+┃ ┣ 📂 Content Optimization
+┃ ┣ 📂 Schema Markup
+┃ ┗ 📂 Featured Snippets
+┃
+┣ 📂 Technical SEO
+┃ ┣ 📂 Crawling
+┃ ┣ 📂 Indexing
+┃ ┣ 📂 XML Sitemaps
+┃ ┣ 📂 RobotsTXT
+┃ ┣ 📂 Canonical Tags
+┃ ┣ 📂 Redirects
+┃ ┣ 📂 Page Speed
+┃ ┣ 📂 Mobile Friendliness
+┃ ┣ 📂 Structured Data
+┃ ┗ 📂 HTTPS / Security
+┃
+┣ 📂 Content SEO
+┃ ┣ 📂 Content Strategy
+┃ ┣ 📂 Topical Authority
+┃ ┣ 📂 Topic Clusters
+┃ ┣ 📂 Content Gaps
+┃ ┣ 📂 Content Refresh
+┃ ┣ 📂 Content Decay
+┃ ┣ 📂 Programmatic SEO
+┃ ┗ 📂 Content Quality
+┃
+┣ 📂 Off-page SEO
+┃ ┣ 📂 Link Building
+┃ ┣ 📂 Digital PR
+┃ ┣ 📂 Guest Posting
+┃ ┣ 📂 Broken Link Building
+┃ ┣ 📂 HARO
+┃ ┣ 📂 Linkable Assets
+┃ ┗ 📂 Backlink Analysis
+┃
+┣ 📂 Local SEO
+┃ ┣ 📂 Google Business Profile
+┃ ┣ 📂 Local Citations
+┃ ┣ 📂 NAP Consistency
+┃ ┣ 📂 Link Building
+┃ ┗ 📂 Reviews
+┃
+┣ 📂 International SEO
+┃ ┣ 📂 Multilingual SEO
+┃ ┣ 📂 Country Targeting
+┃ ┣ 📂 Translation SEO
+┃ ┗ 📂 Hreflang Tags
+┃
+┣ 📂 AI SEO
+┃ ┣ 📂 AI Search Visibility
+┃ ┣ 📂 AI Citations
+┃ ┣ 📂 Brand Mentions
+┃ ┣ 📂 3rd Party Mentions
+┃ ┣ 📂 AI Content Optimization
+┃ ┗ 📂 AI Visibility Tracking
+┃
+┣ 📂 SEO Analytics
+┃ ┣ 📂 Google Analytics 4
+┃ ┣ 📂 Google Search Console
+┃ ┣ 📂 Bing Webmaster
+┃ ┣ 📂 Ranking Tracking
+┃ ┣ 📂 Conversion Tracking
+┃ ┗ 📂 SEO Dashboards
+┃
+┣ 📂 SEO Tools
+┃ ┣ 📂 Ahrefs
+┃ ┣ 📂 Semrush
+┃ ┣ 📂 Screaming Frog
+┃ ┣ 📂 Google Analytics
+┃ ┣ 📂 Keywords Everywhere
+┃ ┣ 📂 SE Ranking
+┃ ┣ 📂 Ubersuggest
+┃ ┗ 📂 Search Console
+┃
+┣ 📂 SEO Automation
+┃ ┣ 📂 AI SEO Workflows
+┃ ┣ 📂 Automated Reporting
+┃ ┣ 📂 Keyword Clustering
+┃ ┣ 📂 Content Optimization
+┃ ┣ 📂 Automated Internal Linking
+┃ ┣ 📂 API Integrations
+┃ ┗ 📂 SEO Agents
+┃
+┗ 📂 SEO Wins
+  ┣ 📂 SEO Hacks
+  ┣ 📂 AI SEO Hacks
+  ┣ 📂 Keyword Research Hacks
+  ┣ 📂 Content Optimization Hacks
+  ┣ 📂 Link Building Hacks
+  ┣ 📂 Traffic Growth
+  ┗ 📂 SEO Resources
