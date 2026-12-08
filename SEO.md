@@ -760,3 +760,10 @@ bot.topia
   ┣ 📂 Link Building Hacks
   ┣ 📂 Traffic Growth
   ┗ 📂 SEO Resources
+
+
+---
+# AEO 지식베이스
+https://github.com/wespreadjam/openaeo
+
+
