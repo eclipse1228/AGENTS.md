@@ -789,6 +789,59 @@ https://github.com/wespreadjam/openaeo
 15. http://realrank.lol — DR 33
 16. http://thehackstack.com — DR 28
 17. http://saaslineup.com — DR 21
+50 free backlinks to get ranked on Google, Bing + AI search:
+
+1. http://Productsboost.com(🐐)
+2. http://crunchbase.com
+3. http://mcpshelf.co
+4. http://stackshare.io
+5. http://launchmcp.co
+6. http://nicklaunches.com
+7. http://g2.com
+8. http://f6s.com
+9. http://whatlaunched.today
+10. http://alternativeto.net
+11. http://producthunt.com (☠️)
+12. http://capterra.com
+13. http://topsaas.space
+14. http://trustradius.com
+15. http://getapp.com
+16. http://goodfirms.co
+17. http://softwaresuggest.com
+18. http://aidirectori.es
+19. http://saashub.com
+20. http://softwareadvice.com
+21. http://selecthub.com
+22. http://saasworthy.com
+23. http://startupstash.com
+24. http://startupslab.site
+25. http://wellfound.com
+26. http://brownbook.net
+27. http://peerlist.io
+28. http://dev.to
+29. http://hashnode.com
+30. http://github.com
+31. http://gravatar.com
+32. http://randomsaas.com
+33. http://rapidapi.com
+34. http://microlaunch.net
+35. http://betterlaunch.co
+36. http://stackboo.com
+37. http://peerpush.com
+38. http://twelve.tools
+39. http://theresanaiforthat.com
+40. http://linkcentre.com
+41. http://dropyoururl.app
+42. http://futuretools.io
+43. http://listbulb.com
+44. http://topai.tools
+45. http://gitlab.com
+46. http://capylaunch.com
+47. http://huggingface.co
+48. http://smollaunch.com
+49. http://shipnlaunch.com
+50. http://mcp.so
+
 
 
 
