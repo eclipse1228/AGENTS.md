@@ -3,3 +3,4 @@
 3. 힙한 폰트: https://andrefont.com/ , https://soofonts.com/ 
 4. jakub.kr/skills  <- desgin audit 
 5. logo design:https://rikyu.ai/ko
+6. icon: https://everyicon.dev/
