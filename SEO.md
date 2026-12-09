@@ -767,3 +767,28 @@ bot.topia
 https://github.com/wespreadjam/openaeo
 
 
+----
+# SEO BACKLINK (APP&WEB SERVICE)
+디렉토리 200곳에 직접 등록했습니다.
+7일도 안 돼 그중 17곳에서 백링크를 얻었습니다:  도팔로우 백링크(1–17):
+
+1. http://twelve.tools — DR 76
+2. http://linkcentre.com — DR 70
+3. http://launchtory.com — DR 66
+4. http://showmysites.com — DR 65
+5. http://launched.tools — DR 64
+6. http://yo.directory — DR 60
+7. http://launchpadly.co — DR 54
+8. http://turbo0.com — DR 53
+9. http://bizmaker.org — DR 53
+10. http://shiporsleep.com — DR 48
+11. http://forpressrelease.com — DR 44
+12. http://dailypings.com — DR 42
+13. https://productsfarm.com — DR 40
+14. http://firstlook.tools — DR 38
+15. http://realrank.lol — DR 33
+16. http://thehackstack.com — DR 28
+17. http://saaslineup.com — DR 21
+
+
+
